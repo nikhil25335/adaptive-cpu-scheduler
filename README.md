@@ -72,6 +72,7 @@ Key Takeaways:
 ---
 
 ## 6. Project Structure
+```text
 src/main/java/org/example/
 ├── ml/
 │   └── BurstTimePredictor.java
@@ -87,7 +88,7 @@ src/main/java/org/example/
 ├── ui/
 │   └── BenchmarkChart.java
 └── Main.java
-
+```
 ---
 
 ## 7. How to Run
